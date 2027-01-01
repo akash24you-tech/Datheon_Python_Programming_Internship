@@ -87,3 +87,55 @@ pip install yfinance
 ### Where the prices come from
 
 The program tries to get a live price first. If yfinance is not installed or there is no internet, it uses the sample price. If there is no sample price either, it asks you to type the current price. The last column of the table shows which one was used.
+
+## Support Chatbot
+
+This is a customer support chatbot for the terminal. It answers common questions about the internship, such as office hours, how to submit, certificates and tasks. It follows rules that I wrote and does not use AI.
+
+You can ask more than one question in the same message. If the chatbot is not sure what you mean, it asks you to confirm with yes or no. If it does not understand at all, it says so and shows what you can ask. It also remembers the last question, so you can type more to get extra details. Type bye, exit or quit to leave.
+
+Here is an example.
+
+```
+You: Hi, when are you open and when do I get my certificate?
+
+Bot: Hello.
+We operate Monday through Friday from 9:00 AM to 6:00 PM IST.
+Certificates are reviewed and issued within 3-5 business days after your code review.
+
+You: how long
+
+Bot: Certificates are reviewed and issued within 3-5 business days after your code review.
+
+You: folders
+
+Bot: I am not sure what you mean. Did you want to ask this?
+  What should my GitHub repository include?
+Type yes or no.
+
+You: yes
+
+Bot: Make a public repository named Datheon_Python_Programming_Internship. Put your source code, clear folders and a short README file in it.
+
+You: bye
+
+Bot: Goodbye. Have a nice day.
+```
+
+### What is in the chatbot folder
+
+1. [chatbot.py](chatbot/chatbot.py) is the program.
+2. [faq.json](chatbot/faq.json) has the questions, the answers and the words the chatbot looks for. You can add a new question here without changing the program.
+
+### How to run it
+
+You need Python 3. There is nothing else to install.
+
+```
+cd chatbot
+python chatbot.py
+```
+
+### Where the answers come from
+
+The greetings and the first three questions and answers come from the sample file that Datheon gives with the task. I wrote the other six questions and all the extra details myself, using what the internship page says. They are for practice and are not official answers from Datheon.

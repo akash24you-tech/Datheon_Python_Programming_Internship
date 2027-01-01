@@ -1,0 +1,101 @@
+{
+  "greetings": [
+    "hello",
+    "hi",
+    "hey",
+    "good morning",
+    "good afternoon"
+  ],
+  "faqs": [
+    {
+      "question": "What are your hours of operation?",
+      "answer": "We operate Monday through Friday from 9:00 AM to 6:00 PM IST.",
+      "more": "That means we are closed on Saturday and Sunday.",
+      "keywords": [
+        "hours of operation",
+        "(opening|business|working|office|support|your) (hours|times?|days)",
+        "^(hours|timings?)$",
+        "(are|is|do|does) (you|it|support|(the|your) (office|support)) (\\w+ )?(open|closed?|available)",
+        "(what time|what days?|which days?) .*(open|closed?|available)"
+      ],
+      "hints": ["hours", "timings?", "open", "closed?", "weekends?", "saturdays?", "sundays?", "holidays?", "office"]
+    },
+    {
+      "question": "How do I submit my internship project?",
+      "answer": "You can submit your public GitHub repository link through your Student Workspace.",
+      "more": "Paste the link in the form, tick each task you finished and click submit.",
+      "keywords": [
+        "(how|where|when|want|need|help)( \\w+){0,3} (submit|hand in|turn in)",
+        "(make|do) (a|my|the) submission",
+        "(submit|submission of) (my|the|a|our) (\\w+ )?(project|work|tasks?|code)",
+        "^(submit|submission)$"
+      ],
+      "hints": ["submit\\w*", "submission", "project", "workspace", "form"]
+    },
+    {
+      "question": "When will I receive my certificate?",
+      "answer": "Certificates are reviewed and issued within 3-5 business days after your code review.",
+      "more": "Business days do not include Saturday and Sunday, so it can take about a week.",
+      "keywords": ["certificates?", "certification"],
+      "hints": ["certif\\w*", "how long", "when will i (get|receive) it", "code review"]
+    },
+    {
+      "question": "How many tasks do I need to complete?",
+      "answer": "You need to complete at least 4 of the 8 tasks in the Python programming internship.",
+      "more": "You can choose which tasks you do. Tick the ones you finished in the form.",
+      "keywords": [
+        "(how many|number of|minimum|which|all|every) (of )?(the )?(\\w+ )?(tasks?|projects?)",
+        "^tasks?$"
+      ],
+      "hints": ["tasks?", "minimum", "how many", "syllabus"]
+    },
+    {
+      "question": "How long is the internship?",
+      "answer": "The tasks in the Python programming internship are planned over 4 weeks.",
+      "keywords": [
+        "how (long|many (weeks|months|days)) .*(internship|program|programme|course)",
+        "(duration|length) of",
+        "^duration$"
+      ],
+      "hints": ["duration", "how long", "weeks?", "months?"]
+    },
+    {
+      "question": "What should my GitHub repository include?",
+      "answer": "Make a public repository named Datheon_Python_Programming_Internship. Put your source code, clear folders and a short README file in it.",
+      "more": "Upload the files and folders themselves, not a ZIP file.",
+      "keywords": [
+        "readme",
+        "(public|private) (repository|repo)",
+        "(what|how|which|name|create|make|set up) .*(repository|repo|github)",
+        "(repository|repo) (name|public|private|include|contain|structure)",
+        "^(repository|repo|github)$"
+      ],
+      "hints": ["repository", "repo", "github", "folders?"]
+    },
+    {
+      "question": "Can I upload a ZIP file?",
+      "answer": "No. Upload your files and folders to GitHub, not a ZIP file.",
+      "keywords": ["zip"],
+      "hints": ["upload\\w*", "files?", "compressed"]
+    },
+    {
+      "question": "Can I change my link after I submit?",
+      "answer": "Yes. You can change your repository link within 24 hours of submitting. After that it is locked.",
+      "more": "Check that all your tasks are in the repository before the 24 hours are over.",
+      "keywords": [
+        "(change|edit|update|fix|correct|replace) .*(link|url|submission|submitted|submitting)",
+        "resubmit\\w*",
+        "submit (it |my \\w+ )?again",
+        "(wrong|incorrect) (link|url)"
+      ],
+      "hints": ["links?", "url", "edit", "change", "mistake", "locked"]
+    },
+    {
+      "question": "Do I need to post on LinkedIn?",
+      "answer": "No, it is optional. You can share a screenshot or a demo video on LinkedIn and tag Datheon.",
+      "more": "The submission page says that tagging Datheon can help top performers get a letter of recommendation.",
+      "keywords": ["linkedin", "linked in", "letters? of recommendation", "lor"],
+      "hints": ["screenshots?", "video", "demo", "post", "recommendation"]
+    }
+  ]
+}
