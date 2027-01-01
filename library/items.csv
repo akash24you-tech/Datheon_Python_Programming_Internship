@@ -1,0 +1,8 @@
+Code,Type,Title,Detail,Length,Price,Borrower,Borrow Date
+B1,Book,The Hobbit,J. R. R. Tolkien,310,15.00,Asha,2026-12-10
+B2,Book,Pride and Prejudice,Jane Austen,432,9.50,,
+B3,Book,A Brief History of Time,Stephen Hawking,256,18.00,,
+M1,Magazine,National Geographic,December 2026,120,6.99,Ravi,2026-12-20
+M2,Magazine,The Economist,November 2026,90,8.50,,
+D1,Digital,Inception,Film,148,14.99,Meera,2026-12-22
+D2,Digital,Spirited Away,Film,125,12.99,,

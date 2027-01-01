@@ -2,6 +2,11 @@
 
 This is my work for the Datheon Python programming internship. Each task has its own folder.
 
+1. Task 1 is the [Hangman](#hangman) game.
+2. Task 2 is the [Stock Portfolio Tracker](#stock-portfolio-tracker).
+3. Task 4 is the [Support Chatbot](#support-chatbot).
+4. Task 5 is the [Library Inventory System](#library-inventory-system).
+
 ## Hangman
 
 This is a word guessing game for the terminal. The computer picks a hidden word and you guess it one letter at a time. You can make 6 wrong guesses. Each wrong guess adds a new part to the drawing.
@@ -139,3 +144,60 @@ python chatbot.py
 ### Where the answers come from
 
 The greetings and the first three questions and answers come from the sample file that Datheon gives with the task. I wrote the other six questions and all the extra details myself, using what the internship page says. They are for practice and are not official answers from Datheon.
+
+## Library Inventory System
+
+This program keeps track of the items in a library. It has a menu where you can show, find, add, remove, check out and return items. It can also print an audit report.
+
+There are three kinds of items, and each one works out its fee in its own way.
+
+1. A book is free for 14 days. After that it costs 10 cents a day.
+2. A magazine is free for 7 days. After that it costs 5 cents a day.
+3. Digital media, such as a film, costs 1 dollar for each week that is started.
+
+The fee for a late book or magazine is never more than its price. Every change is saved, so your items are still there the next time you run the program.
+
+Here is part of the audit report. I ran it on 1 January 2027. The fees grow each day, so you will see higher numbers.
+
+```
+Code  Type      Title                           Price  Borrower      Since       Days    Fee
+B1    Book      The Hobbit                      15.00  Asha          2026-12-10    22   0.80
+B2    Book      Pride and Prejudice              9.50  In the library
+B3    Book      A Brief History of Time         18.00  In the library
+M1    Magazine  National Geographic              6.99  Ravi          2026-12-20    12   0.25
+M2    Magazine  The Economist                    8.50  In the library
+D1    Digital   Inception                       14.99  Meera         2026-12-22    10   2.00
+D2    Digital   Spirited Away                   12.99  In the library
+
+Items: 7
+On loan: 3
+Total value: $85.97
+Fees due so far: $3.05
+Fees from returned items: $0.00
+```
+
+### What is in the library folder
+
+1. [inventory.py](library/inventory.py) is the program to run. It has the menu and the Manager class, which handles loans, returns and the report.
+2. [models.py](library/models.py) has the classes for the items.
+3. [items.csv](library/items.csv) has the items. It starts with 7 examples.
+4. [history.csv](library/history.csv) has a list of every change.
+
+### How to run it
+
+You need Python 3. There is nothing else to install.
+
+```
+cd library
+python inventory.py
+```
+
+### How the classes work
+
+LibraryItem is an abstract class, so you cannot make an item from it directly. Book, Magazine and DigitalMedia are built on top of it. Each one has its own fee rule and adds its own details.
+
+The price, the borrower and the dates are private. The program checks every new value before it is saved, so a price cannot be below zero and a loan cannot start in the future. Two items are equal if they have the same code. The length of an item is its pages or minutes.
+
+### Where the sample items come from
+
+The titles are real, but I made up the prices, page counts, running times and borrowers for practice.
